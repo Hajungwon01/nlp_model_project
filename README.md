@@ -143,7 +143,7 @@ git init
 git add .
 git commit -m "Initial commit: NLP model project"
 git branch -M main
-git remote add origin https://github.com/사용자계정/nl_model_project.git
+git remote add origin https://github.com/사용자계정/nlp_model_project.git
 git push -u origin main
 ```
 
