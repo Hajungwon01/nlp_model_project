@@ -1,0 +1,6 @@
+dropout: 0.5
+embedding_dim: 128
+hidden_dim: 256
+learning_rate: 0.001
+num_layers: 2
+vocab_size: 30000

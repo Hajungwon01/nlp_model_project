@@ -1,0 +1,16 @@
+config: !!python/object:__main__.Config
+  batch_size: 64
+  data_path: ./data/ratings.txt
+  dropout: 0.5
+  embedding_dim: 128
+  hidden_dim: 256
+  learning_rate: 0.001
+  max_epochs: 10
+  max_len: 50
+  max_vocab_size: 30000
+  min_freq: 2
+  num_workers: 4
+  seed: 42
+  val_ratio: 0.2
+  weight_decay: 0.0001
+vocab_size: 26336
